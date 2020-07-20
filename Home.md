@@ -12,13 +12,7 @@ In order to build the avr crypto lib, you need to:
    3. image for a firmware of yours
  * flash built firmware
 
-### Cloning repository
 
-Cloning the repository is the standard way of cloning github repo:
-`
-$ cd Sources
-$ git clone https://github.com/rcoscali/avr-crypto-lib.git
-`
 
 ### Configure repository
 
