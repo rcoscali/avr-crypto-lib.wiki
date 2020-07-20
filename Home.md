@@ -3,7 +3,7 @@
 ## AVR crypto lib build
 
 In order to build the avr crypto lib, you need to:
- * clone the repository
+ * clone the repository 
  * configure the repository in order to build for a specific Arduino board
  * add link to tools in the bin dir
  * build targets:
@@ -14,7 +14,6 @@ In order to build the avr crypto lib, you need to:
 
 
 
-### Configure repository
 
 ### Link tools
 
